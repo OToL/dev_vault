@@ -21,9 +21,7 @@ date: 2026-06-06
     - curl
 - [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)
 
-# Basic Shortcuts
-
-# Misc
+# Keymaps
 
 ## Normal Mode
 
@@ -43,14 +41,18 @@ date: 2026-06-06
 - \<leader\>sg: Telescope workspace grep
 - [Telescope] Ctrl+i: Search in specific file (--iglob)
 
-# Marks
+# Marks 
 
-- m; : toggle mark on current line
+- m': toggle mark on current line
 - m\<char\>: set mark \<char\> (a-z: file, A-Z: global)
 - '\<char\>: go to mark \<char\>
-- ]b / [b: next/previous mark in buffer
-- dm / dM: delete marks on current line / in buffer
-- \<leader\>sm: Telescope marks
+- ]' / [': next/previous mark in buffer
+- \<leader\>s': Telescope marks
+
+# Bookmarks
+
+- ]" / [": next/previous bookmark in buffer
+- m": toggle bookmark on current line
 
 # Quick Fix
 
