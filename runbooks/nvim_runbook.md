@@ -13,7 +13,7 @@ date: 2026-06-06
 - Dependencies:
     - [Git](https://git-scm.com/): `vim.pack` to clone plugins' depot
     - [NodeJS + npm](https://nodejs.org/): Debug Adapter Protocols
-    - [CMake](https://cmake.org/): Plugins compiling internal tools e.g. Telescope's fzf-native
+    - [CMake](https://cmake.org/): Plugins compiling internal C/C++ tools e.g. fzf-native
     - rust: Unreal UDEV plugin to build its project scanner tool
     - ripgrep
     - fzf
