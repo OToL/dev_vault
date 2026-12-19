@@ -75,13 +75,13 @@
 
 /* Style code blocks with better appearance */
 .article-content code {
-    background: #1e293b !important;
-    color: #e2e8f0 !important;
-    padding: 0.3rem 0.6rem !important;
-    border-radius: 6px !important;
+    background: #e2e8f0 !important;
+    color: #1e293b !important;
+    padding: 0.1rem 0.4rem !important;
+    border-radius: 4px !important;
     font-family: 'Monaco', 'Menlo', 'Consolas', monospace !important;
-    font-size: 0.85rem !important;
-    border: 1px solid #374151 !important;
+    font-size: 0.85em !important;
+    border: 1px solid #cbd5e1 !important;
     font-weight: 500 !important;
 }
 
@@ -125,4 +125,40 @@
     margin: 0 0.25rem;
     max-height: 1.6em;
     border-radius: 4px;
+}
+
+/* Tables (same look as the retrogaming tables) */
+.article-content table {
+    display: block; /* lets a wide table scroll sideways instead of overflowing on small screens */
+    overflow-x: auto;
+    width: fit-content;
+    max-width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.article-content th,
+.article-content td {
+    padding: 0.5rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #cbd5e1;
+    color: #374151;
+}
+
+.article-content th {
+    background: #f1f5f9;
+    border-bottom: 1px solid #94a3b8;
+    color: #1e293b;
+    white-space: nowrap;
+}
+
+.article-content tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.article-content tbody tr:last-child td {
+    border-bottom: none;
 }

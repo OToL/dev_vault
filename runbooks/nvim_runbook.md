@@ -9,6 +9,7 @@ date: 2026-06-06
 - Package managers:
     - \[Windows\] Chocolatery
     - \[MacOs\] Brew
+    - \[Linux\] APT, Pacman, etc.
 - [Nvim Installation](https://github.com/neovim/neovim/releases)
 - Dependencies:
     - [Git](https://git-scm.com/): `vim.pack` to clone plugins' depot
@@ -21,45 +22,121 @@ date: 2026-06-06
     - curl
 - [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)
 
-# Keymaps
+# General
 
-## Normal Mode
 
-- CTRL+q: add a cursor
+| Keymap        |  Context   | Info                                                           |
+|---------------|:----------:|----------------------------------------------------------------|
+| CTRL+q        |   INSERT   | Insert a new cursor                                            |
+| an/in         |   VISUAL   | Select outer/inner node                                        |
+| CTR+v \<key\> |   INSERT   | Display terminal `key` code                                    |
+| bd            |   NORMAL   | Close current buffer                                           |
+| ba            |   NORMAL   | Select entire buffer content                                   |
+| bk            |   NORMAL   | Close all other buffer                                         |
+| bf            |   NORMAL   | Buffer fuzzy search                                            |
+| CTRL+a/x      |   INSERT   | Increment/decrement value                                      |
+| CTRL+xo       |   INSERT   | Invoke completion                                              |
+| CTRL+wv       |   INSERT   | Horizontal split                                               |
+| CTRL+ws       |   INSERT   | Vertical split                                                 |
+| CTRL+wz       |   INSERT   | Toggle zoom current buffer                                     |
+| <leader>yp    | INSERT;OIL | Copy current buffer/entry full path to clipboard               |
+| <leader>yP    | INSERT;OIL | Copy current buffer/entry relative path to clipboard           |
+| <leader>yf    | INSERT;OIL | Copy current buffer/entry name to clipboard                    |
+| <leader>yd    | INSERT;OIL | Copy current buffer/entry relative directory path to clipboard |
+| <leader>yD    | INSERT;OIL | Copy current buffer/entry full directory path to clipboard     |
 
-## Insert Mode
 
-- CTL+v \<key\>: Display the actual key
+# LSP
 
-## Visual Mode
 
-- an : visually select outer node 
-- in : visually select inner node 
+| Keymap | Context | Info                                       |
+|--------|:-------:|--------------------------------------------|
+| grs    | NORMAL  | Show signature                             |
+| CTRL+s | INSERT  | Show/hide signature                        |
+| grh    | NORMAL  | Clang toggle header/source                 |
+| gra    | NORMAL  | Show code action                           |
+| grn    | NORMAL  | Rename symbol                              |
+| grp    | NORMAL  | Show definition in floating window         |
+| grr    | NORMAL  | Show symbols preference                    |
+| grd    | NORMAL  | Go to symbol's definition                  |
+| grD    | NORMAL  | Open symbol's definition in vertical split |
+| ]/[d   | INSERT  | Next/previous diagnostic                   |
+|:cc|COMMAND|First diagnostic|
+
+
+# Search
+
+
+| Intent                                        | Command           |
+|-----------------------------------------------|-------------------|
+| Next/previous match                           | n / N             |
+| Search word under the cursor forward/backward | * / #             |
+| Force case sensitive                          | /foo\\C           |
+| Force case insensitive                        | /foo\\c           |
+| Starts/ends with                              | /\\\<foo /foo\\>  |
+| Line starts/ends with                         | /^foo /foo$       |
+| Whole word only                               | /\\<foo\\>        |
+| Use regex without backslashes                 | /\vfoo(bar\|baz)+ |
+| Treat everything literally                    | /\Vfoo.bar        |
+
 
 # Grep
 
-- \<leader\>sg: Telescope workspace grep
-- [Telescope] Ctrl+i: Search in specific file (--iglob)
+
+| Keymap       | Context | Info                                     |
+|--------------|:-------:|------------------------------------------|
+| \<leader\>sg | NORMAL  | Telescope's grep in workspace            |
+| \<leader\>sg |   OIL   | Telescope's grep in current Oil folder   |
+| CTRL+i       |   OIL   | Grep in files matching pattern (--iglob) |
+
 
 # Marks 
 
-- m': toggle mark on current line
-- m\<char\>: set mark \<char\> (a-z: file, A-Z: global)
-- '\<char\>: go to mark \<char\>
-- ]' / [': next/previous mark in buffer
-- \<leader\>s': Telescope marks
+
+| Keymap       | Context | Info                                       |
+|--------------|:-------:|--------------------------------------------|
+| m'           | NORMAL  | Toggle lowercase mark on current line      |
+| m\<char\>    | NORMAL  | Set mark \<char\> (a-z: file, A-Z: global) |
+| '\<char\>    | NORMAL  | Go to mark \<char\>                        |
+| ]/['         | NORMAL  | Next/previous mark in buffer               |
+| \<leader\>s' | NORMAL  | Telescope marks                            |
+
 
 # Bookmarks
 
-- ]" / [": next/previous bookmark in buffer
-- m": toggle bookmark on current line
+
+| Keymap        | Context | Info                            |
+|---------------|:-------:|---------------------------------|
+| m"            | NORMAL  | Toggle bookmark on current line |
+| ]/["          | NORMAL  | Next/previous bookmark          |
+| \<leader\>s"" | NORMAL  | Telescope bookmarks             |
+
 
 # Quick Fix
 
-- Quick fix command:
-    - cdo \<cmd\>: apply a command to each quick fix line
-    - cfdo \<cmd\>: apply a command to once per file of the quick fix entries
-- \<qfix cmd\> \<cmd1\> | \<cmd2\> | ... : chain commands for each cdo/cfdo execution
-    ```
-    :cdo s/aa/bb/g | update | bd
-    ```
+
+| Keymap                                   |  Context  | Info                                                                             |
+|------------------------------------------|:---------:|----------------------------------------------------------------------------------|
+| CTR+q                                    | TELESCOPE | Send current list to quickfix                                                    |
+| ]/[q                                     |  NORMAL   | Next/previous quickfix entry                                                     |
+| cdo \<cmd\>                              |  COMMAND  | Apply a command to each quickfix line                                            |
+| cfo \<cmd\>                              |  COMMAND  | Apply a command to once per file of the quick fix entries                        |
+| \<qfix cmd\> \<cmd1\> \| \<cmd2\> \| ... |  COMMAND  | chain commands for each cdo/cfdo execution e.g. `:cdo s/aa/bb/g \| update \| bd` |
+
+
+# Folds
+
+
+| Keymap | Context | Info                                                 |
+|--------|:-------:|------------------------------------------------------|
+| za     | NORMAL  | Toggle fold under cursor                             |
+| zA     | NORMAL  | Toggle fold under cursor and all nested folds        |
+| zc/zo  | NORMAL  | Close/open fold under cursor                         |
+| zC/zO  | NORMAL  | Close/open fold under cursor and all nested folds    |
+| zM/zR  | NORMAL  | Close/open all folds in file                         |
+| zm/zr  | NORMAL  | Fold one more/one less level in whole file           |
+| zv     | NORMAL  | Unfold just enough to show cursor line               |
+| zx     | NORMAL  | Recompute folds (when they look wrong after editing) |
+| zj/zk  | NORMAL  | Move to next/previous fold                           |
+| ]/[z   | NORMAL  | Next/previous fold start (repeatable with ; and ,)   |
+
