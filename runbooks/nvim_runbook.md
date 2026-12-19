@@ -21,7 +21,7 @@ date: 2026-06-06
     - fd
     - curl
 - [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)
-- [Config]()
+- [Config](https://github.com/OToL/dotfiles/tree/main/)
 
 # General
 
@@ -122,6 +122,7 @@ date: 2026-06-06
 |------------------------------------------|:---------:|----------------------------------------------------------------------------------|
 | CTR+q                                    | TELESCOPE | Send current list to quickfix                                                    |
 | ]/[q                                     |  NORMAL   | Next/previous quickfix entry                                                     |
+| <leader>td                               |  NORMAL   | Toggle qucikfix window                                                           |
 | cdo \<cmd\>                              |  COMMAND  | Apply a command to each quickfix line                                            |
 | cfo \<cmd\>                              |  COMMAND  | Apply a command to once per file of the quick fix entries                        |
 | \<qfix cmd\> \<cmd1\> \| \<cmd2\> \| ... |  COMMAND  | chain commands for each cdo/cfdo execution e.g. `:cdo s/aa/bb/g \| update \| bd` |
@@ -147,11 +148,35 @@ date: 2026-06-06
 # Git
 
 
-
-| Keymap | Context | Info                                                 |
-|--------|:-------:|------------------------------------------------------|
-|<leader>lg|NORMAL| Open lazygit |
-
-
-
-
+| Keymap            |     Context      | Info                                                      |
+|-------------------|:----------------:|-----------------------------------------------------------|
+| \<leader\>gl      |      NORMAL      | Open lazygit                                              |
+| \<leader\>gd      |      NORMAL      | Toggle inline buffer diff using mini.diff                 |
+| \<leader\>gD      |      NORMAL      | Workspace diff browser aka CODEDIFF context               |
+| \<leader\>gh      |      NORMAL      | Buffer git history                                        |
+| \<leader\>gH      |      NORMAL      | Depot git history                                         |
+| gHgh              |      NORMAL      | Undo the hunk under the cursor                            |
+| ]/[h              |      NORMAL      | Next/previous hunk                                        |
+| :Gitsigns \<cmd\> |     COMMAND      | Invoke git command                                        |
+| a                 |     LAZYGIT      | Stage all files                                           |
+| C                 |     LAZYGIT      | Commit staged files                                       |
+| P                 |     LAZYGIT      | Push committed files                                      |
+| q                 |     LAZYGIT      | Quit lazygit                                              |
+| ?                 |     LAZYGIT      | Open the help                                             |
+| \<Enter\>         |     LAZYGIT      | Open conflict view of selected file (conflicts marked UU) |
+| m                 |     LAZYGIT      | Merge/rebase menu: continue, abort, skip                  |
+| M                 |     LAZYGIT      | Open a menu of merge conflict options                     |
+| space             | LAZYGIT CONFLICT | Keep selected version                                     |
+| b                 | LAZYGIT CONFLICT | Keep both versions                                        |
+| z                 | LAZYGIT CONFLICT | Undo last choice                                          |
+| e                 | LAZYGIT CONFLICT | Edit file to resolve by hand                              |
+| ]/[c              |     CODEDIFF     | Next/previous hunk                                        |
+| ]/[f              |     CODEDIFF     | Next/previous file                                        |
+| -                 |     CODEDIFF     | Stage/unstage current file                                |
+| gS                |     CODEDIFF     | Switch between staged/unstaged diff of current file       |
+| do/dp             |     CODEDIFF     | Get change from/put change to other side                  |
+| gc                |     CODEDIFF     | Toggle only hunks/whole file                              |
+| t                 |     CODEDIFF     | Toggle side by side/single pane layout                    |
+| gf                |     CODEDIFF     | Open file in a normal tab                                 |
+| q                 |     CODEDIFF     | Close                                                     |
+| g?                |     CODEDIFF     | Show all keymaps                                          |
