@@ -24,13 +24,19 @@
     
     <main>
         <div class="container">
-            <div class="article-content">
-                <h1 style="border-bottom: 2px solid #e2e8f0;font-size: 3rem; font-weight: 600; color: #2c5aa0; margin-bottom: 2.5rem; text-align: center;">
-                    {{ title }}
-                </h1>
-                {{ content | safe }}
+            <h1 class="runbook-title" style="border-bottom: 2px solid #e2e8f0;font-size: 3rem; font-weight: 600; color: #2c5aa0; margin-bottom: 2.5rem; text-align: center;">
+                {{ title }}
+            </h1>
+            <div class="runbook-layout">
+                <aside class="runbook-toc">
+                    <div class="runbook-toc-title">Contents</div>
+                </aside>
+                <div class="article-content">
+                    {{ content | safe }}
+                </div>
             </div>
         </div>
     </main>
+    <script type="module" src="{{ baseUrl }}/js/runbook-toc.js"></script>
 </body>
 </html>

@@ -10,9 +10,9 @@ date: 2026-06-06
     - \[Windows\] Chocolatery
     - \[MacOs\] Brew
     - \[Linux\] APT, Pacman, etc.
-- [Nvim Installation](https://github.com/neovim/neovim/releases)
+- [Neovim](https://github.com/neovim/neovim/releases)
 - Dependencies:
-    - [Git](https://git-scm.com/): `vim.pack` to clone plugins' depot
+    - [Git](https://git-scm.com/): `vim.pack` to install neovim plugins
     - [NodeJS + npm](https://nodejs.org/): Debug Adapter Protocols
     - [CMake](https://cmake.org/): Plugins compiling internal C/C++ tools e.g. fzf-native
     - rust: Unreal UDEV plugin to build its project scanner tool
@@ -21,6 +21,7 @@ date: 2026-06-06
     - fd
     - curl
 - [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)
+- [Config]()
 
 # General
 
@@ -30,10 +31,10 @@ date: 2026-06-06
 | CTRL+q        |   INSERT   | Insert a new cursor                                            |
 | an/in         |   VISUAL   | Select outer/inner node                                        |
 | CTR+v \<key\> |   INSERT   | Display terminal `key` code                                    |
-| bd            |   NORMAL   | Close current buffer                                           |
-| ba            |   NORMAL   | Select entire buffer content                                   |
-| bk            |   NORMAL   | Close all other buffer                                         |
-| bf            |   NORMAL   | Buffer fuzzy search                                            |
+| <leader>bd    |   NORMAL   | Close current buffer                                           |
+| <leader>ba    |   NORMAL   | Select entire buffer content                                   |
+| <leader>bk    |   NORMAL   | Close all other buffer                                         |
+| <leader>bf    |   NORMAL   | Buffer fuzzy search                                            |
 | CTRL+a/x      |   INSERT   | Increment/decrement value                                      |
 | CTRL+xo       |   INSERT   | Invoke completion                                              |
 | CTRL+wv       |   INSERT   | Horizontal split                                               |
@@ -44,6 +45,8 @@ date: 2026-06-06
 | <leader>yf    | INSERT;OIL | Copy current buffer/entry name to clipboard                    |
 | <leader>yd    | INSERT;OIL | Copy current buffer/entry relative directory path to clipboard |
 | <leader>yD    | INSERT;OIL | Copy current buffer/entry full directory path to clipboard     |
+| ALT+w         |   INSERT   | Close current window                                           |
+| ALT+f         |   INSERT   | Close floating windows                                         |
 
 
 # LSP
@@ -61,7 +64,7 @@ date: 2026-06-06
 | grd    | NORMAL  | Go to symbol's definition                  |
 | grD    | NORMAL  | Open symbol's definition in vertical split |
 | ]/[d   | INSERT  | Next/previous diagnostic                   |
-|:cc|COMMAND|First diagnostic|
+| :cc    | COMMAND | First diagnostic                           |
 
 
 # Search
@@ -139,4 +142,16 @@ date: 2026-06-06
 | zx     | NORMAL  | Recompute folds (when they look wrong after editing) |
 | zj/zk  | NORMAL  | Move to next/previous fold                           |
 | ]/[z   | NORMAL  | Next/previous fold start (repeatable with ; and ,)   |
+
+
+# Git
+
+
+
+| Keymap | Context | Info                                                 |
+|--------|:-------:|------------------------------------------------------|
+|<leader>lg|NORMAL| Open lazygit |
+
+
+
 
