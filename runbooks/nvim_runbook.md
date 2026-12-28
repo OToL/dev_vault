@@ -125,7 +125,7 @@ date: 2026-06-06
 | ]/[q                                     |  NORMAL   | Next/previous quickfix entry                                                     |
 | <leader>td                               |  NORMAL   | Toggle qucikfix window                                                           |
 | cdo \<cmd\>                              |  COMMAND  | Apply a command to each quickfix line                                            |
-| cfo \<cmd\>                              |  COMMAND  | Apply a command to once per file of the quick fix entries                        |
+| cfdo \<cmd\>                             |  COMMAND  | Apply a command to once per file of the quick fix entries                        |
 | \<qfix cmd\> \<cmd1\> \| \<cmd2\> \| ... |  COMMAND  | chain commands for each cdo/cfdo execution e.g. `:cdo s/aa/bb/g \| update \| bd` |
 
 
@@ -142,8 +142,21 @@ date: 2026-06-06
 | zm/zr  | NORMAL  | Fold one more/one less level in whole file           |
 | zv     | NORMAL  | Unfold just enough to show cursor line               |
 | zx     | NORMAL  | Recompute folds (when they look wrong after editing) |
-| zj/zk  | NORMAL  | Move to next/previous fold                           |
 | ]/[z   | NORMAL  | Next/previous fold start (repeatable with ; and ,)   |
+
+
+# Spelling
+
+
+| Keymap          | Context | Info                                                     |
+|-----------------|:-------:|----------------------------------------------------------|
+| \<leader\>ts    | NORMAL  | Toggle spell check (on by default for markdown/git/text) |
+| :ToggleSpelling | COMMAND | Toggle spell check                                       |
+| ]/[S            | NORMAL  | Next/previous misspelled word                            |
+| z=              | NORMAL  | Suggestions for word under cursor                        |
+| 1z=             | NORMAL  | Replace word with first suggestion                       |
+| CTRL+x s        | INSERT  | Suggestions as completion menu                           |
+| :spellrepall    | COMMAND | Repeat last z= fix on all matching words in file         |
 
 
 # Git

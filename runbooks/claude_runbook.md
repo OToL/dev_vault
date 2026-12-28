@@ -41,12 +41,12 @@ date: 2026-10-10
 # Basic Workflows
 
 - Select the model suitable for your task with `/model` 
-    |model|task|
-    |---|---|
-    |Fable|Most capable for the hardest and longest running tasks|
-    |Opus|Complex work and everyday tasks|
-    |Sonnet|Most efficient for simple and coding tasks|
-    |Haiku|Best for quick answers|
+    | model  | task                                                   |
+    |--------|--------------------------------------------------------|
+    | Fable  | Most capable for the hardest and longest running tasks |
+    | Opus   | Complex work and everyday tasks                        |
+    | Sonnet | Most efficient for simple and coding tasks             |
+    | Haiku  | Best for quick answers                                 |
 - Select appropriate effort level with `/effort`; `medium` is usually sufficient for most tasks
 - Avoid using detailed multi-step plans; trust the model and steer its behaviour via clear `Guardrails` and intermediate/final `Verifications`
 - Most tasks can be completed using a simple 3-step workflow:
