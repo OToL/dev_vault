@@ -96,13 +96,14 @@ date: 2026-06-06
 # Marks 
 
 
-| Keymap       | Context | Info                                       |
-|--------------|:-------:|--------------------------------------------|
-| m'           | NORMAL  | Toggle lowercase mark on current line      |
-| m\<char\>    | NORMAL  | Set mark \<char\> (a-z: file, A-Z: global) |
-| '\<char\>    | NORMAL  | Go to mark \<char\>                        |
-| ]/['         | NORMAL  | Next/previous mark in buffer               |
-| \<leader\>s' | NORMAL  | Telescope marks                            |
+| Keymap       | Context | Info                                             |
+|--------------|:-------:|--------------------------------------------------|
+| m'           | NORMAL  | Toggle lowercase mark on current line            |
+| m\<char\>    | NORMAL  | Set mark \<char\> (a-z: file, A-Z: global)       |
+| '\<char\>    | NORMAL  | Go to mark \<char\>                              |
+| ]/['         | NORMAL  | Next/previous mark in buffer                     |
+| \<leader\>s' | NORMAL  | Telescope marks                                  |
+| :delm!       | COMMAND | Delete all lowercase marks in the current buffer |
 
 
 # Bookmarks
