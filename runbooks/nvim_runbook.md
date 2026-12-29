@@ -47,6 +47,7 @@ date: 2026-06-06
 | <leader>yD    | INSERT;OIL | Copy current buffer/entry full directory path to clipboard     |
 | ALT+w         |   INSERT   | Close current window                                           |
 | ALT+f         |   INSERT   | Close floating windows                                         |
+| g<            |   NORMAL   | Go to shell command output e.g. :!pwd                          |
 
 
 # LSP

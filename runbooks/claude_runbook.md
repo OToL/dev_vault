@@ -19,7 +19,7 @@ date: 2026-10-10
 - Try to achieve your goal using the model's capabilities first and create SKILL(s) to steer/correct it when needed
 - Use `/skill-doctor` to see the cost (number of consumed tokens) and usage (hit count) of your skills  
 
-# Session
+# Session & Context
 
 - Name your session with `/rename` so it is easy to resume
 - Keep context under 60% and compact/hand off when exceeding this limit
@@ -37,6 +37,9 @@ date: 2026-10-10
     - Model name
     - Model effort
     - Context usage
+- MCPs are great but sometimes inefficient
+    - Monitor their performance (request count) and tokens consumption (large answers to process)
+    - When available, prefer CLIs because they are often more efficient and allow batch processing e.g. Perforce MCP vs CLI
 
 # Basic Workflows
 
